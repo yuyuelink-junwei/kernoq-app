@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.5",
-  "versionCode": 23,
-  "apkUrl": "https://github.com/yuyuelink-junwei/kernoq-app/releases/download/v1.7.6/Kernoq-v1.7.6.apk",
-  "sha256": "678ea6688c0e44f108ea62e41aff7dc35e20faa2453435516e7d87af425cced4",
-  "changelog": "Kernoq v1.7.5",
+  "versionName": "1.7.7",
+  "versionCode": 25,
+  "apkUrl": "https://github.com/yuyuelink-junwei/kernoq-app/releases/download/v1.7.7/Kernoq-v1.7.7.apk",
+  "sha256": "1d9e829013fac05f494cb1813061381357176330565ad50d37c117cd5da40bd4",
+  "changelog": "Kernoq v1.7.7",
   "minVersionCode": 0,
   "forceUpdate": false,
   "publishedAt": "2026-12-16"
