@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.7",
-  "versionCode": 25,
-  "apkUrl": "https://github.com/yuyuelink-junwei/kernoq-app/releases/download/v1.7.7/Kernoq-v1.7.7.apk",
-  "sha256": "1d9e829013fac05f494cb1813061381357176330565ad50d37c117cd5da40bd4",
-  "changelog": "Kernoq v1.7.7",
+  "versionName": "1.7.8",
+  "versionCode": 26,
+  "apkUrl": "https://github.com/yuyuelink-junwei/kernoq-app/releases/download/v1.7.8/Kernoq-v1.7.8.apk",
+  "sha256": "74ef66d5fe413a631f362e65b917d54931514f57c6a269f7b6b5f3212271edb9",
+  "changelog": "修复断开后 auto-connect 复活问题：用户断开后不复活、全新启动 auto-connect 正常、状态轮询不顶回已连接、系统重建走向停止。4 项回归测试全部通过。",
   "minVersionCode": 0,
   "forceUpdate": false,
   "publishedAt": "2026-12-16"
