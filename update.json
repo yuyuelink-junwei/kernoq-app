@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.9",
-  "versionCode": 27,
-  "apkUrl": "https://github.com/yuyuelink-junwei/kernoq-app/releases/download/v1.7.9/Kernoq-v1.7.9.apk",
-  "sha256": "b8a5fe1bf541f305dec672425fde9c676280f6aea213786019dff83c9866aea5",
-  "changelog": "修复：新增 reloadTunnel，隧道运行时原地重载配置（无需断线重连）；配置先校验，非法配置不会破坏当前连接。",
+  "versionName": "1.8.0",
+  "versionCode": 28,
+  "apkUrl": "https://github.com/yuyuelink-junwei/kernoq-app/releases/download/v1.8.0/Kernoq-v1.8.0.apk",
+  "sha256": "6cfcf9d223b1485e4457bc42e5d638a18cfb1010d5a84a827d2f41ed13a159d3",
+  "changelog": "Kernoq v1.8.0",
   "minVersionCode": 0,
   "forceUpdate": false,
   "publishedAt": "2026-12-17"
