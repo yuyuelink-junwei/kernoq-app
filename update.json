@@ -1,10 +1,10 @@
 {
-  "versionName": "1.8.2",
-  "versionCode": 30,
-  "apkUrl": "https://github.com/yuyuelink-junwei/kernoq-app/releases/download/v1.8.2/Kernoq-v1.8.2.apk",
-  "sha256": "bfa2961c30da5320445fb73dce269337571e90b4ed0c70da72a08377ec386aa5",
-  "changelog": "Kernoq v1.8.2",
+  "versionName": "1.8.3",
+  "versionCode": 31,
+  "apkUrl": "https://github.com/yuyuelink-junwei/kernoq-app/releases/download/v1.8.3/Kernoq-v1.8.3.apk",
+  "sha256": "5cc21c30103a150552c16febdae0bfcefaebef6de35611ff5646bf6e362041dc",
+  "changelog": "Kernoq v1.8.3",
   "minVersionCode": 0,
   "forceUpdate": false,
-  "publishedAt": "2026-12-18"
+  "publishedAt": "2026-12-19"
 }
